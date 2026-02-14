@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>form태그</title>
+</head>
+<body>
+  <!-- 양식 -->
+  <form action="#">
+    <div>
+      <span>아이디</span>
+      <input 
+        type="text" placeholder="아이디를 입력하세요."
+        name="memberId" id="member-id"
+      />
+    </div>
+    <div>
+      <span>비밀번호</span>
+      <input 
+        type="password" placeholder="8글자 이상, 대문자, 특수문자 포함"
+        name="memberPassword" id="member-password"
+      />
+    </div>
+    <fieldset>
+      <legend>학과명</legend>
+      <input type="text" name="department" list="dep-list" />
+      <datalist id="dep-list">
+        <option value="컴퓨터공학과"></option>
+        <option value="전자공학과"></option>
+        <option value="금융공학과"></option>
+        <option value="경영학과"></option>
+      </datalist>
+    </fieldset>
+
+    <textarea style="resize: none;" rows="4" cols="50"></textarea>
+    
+    <fieldset>
+      <legend>성별</legend>
+      <div>
+        <label><input type="radio" name="gender" value="none"> 선택 안함</label>
+        <label><input type="radio" name="gender" value="women"> 여성</label>
+        <label><input type="radio" name="gender" value="men"> 남성</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>취미</legend>
+      <div>
+        <label><input type="checkbox" name="hobbies" value="음악감상"/>음악감상</label>
+        <label><input type="checkbox" name="hobbies" value="영화시청"/>영화시청</label>
+        <label><input type="checkbox" name="hobbies" value="tv시청"/>tv시청</label>
+        <label><input type="checkbox" name="hobbies" value="축구경기시청"/>축구경기시청</label>
+        <label><input type="checkbox" name="hobbies" value="코딩하기"/>코딩하기</label>
+        <label><input type="checkbox" name="hobbies" value="노래"/>노래</label>
+        <label><input type="checkbox" name="hobbies" value="춤"/>춤</label>
+        <label><input type="checkbox" name="hobbies" value="타자게임"/>타자게임</label>
+        <label><input type="checkbox" name="hobbies" value="코딩게임"/>코딩게임</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>학과선택</legend>
+      <select name="major">
+        <option value="electric">전자공학과</option>
+        <option value="computer">컴퓨터공학과</option>
+        <option value="finance">금융정보공학과</option>
+        <option value="construction">건축학과</option>
+        <option value="mechanic">기계공학과</option>
+        <option value="music">실용음악과</option>
+        <option value="biology">생명공학과</option>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend>파일첨부</legend>
+      <label for="img"><img src="./images/icon03/weight_1008002.png" alt="weight" /></label>
+      <input type="file" name="img" id="img" style="display: none;"/>
+    </fieldset>
+
+    <fieldset>
+      <legend>그 외 속성 타입</legend>
+      <div>
+        <span>색상</span><input type="color" name="color" />
+      </div>
+      <div>
+        <span>이메일</span><input type="email" name="email" />
+      </div>
+      <div>
+        <span>연락처</span><input type="tel" name="tel" />
+      </div>
+      <div>
+        <span>날짜</span><input type="date" name="date" />
+        <span>날짜</span><input type="datetime-local" name="datetime-local" />
+      </div>
+      <div>
+        <span>참여인원</span>
+        <input 
+          type="number" name="number" value="1" min="0" max="100" step="5" 
+        />
+      </div>
+      <div>
+        <span>단계(상, 중, 하)</span>
+        <input 
+          type="range" name="range" value="1" min="1" max="3"
+        />
+      </div>
+    </fieldset>
+
+    <!-- 아무것도 적지 않았을 때 submit -->
+    <button type="submit">전송</button>
+    <button type="reset">리셋</button>
+    <button type="button">버튼</button>
+  </form>
+</body>
+</html>
